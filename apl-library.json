@@ -1,20 +1,20 @@
 {
-  "name": "uproot",
-  "package": "uproot",
-  "version": "1.0.0",
-  "title": "مكتبة uproot — مكتبة uproot للغة APL للغة APL",
-  "description": "مكتبة uproot للغة APL. كلمات عربية للغة APL تلف حزمة uproot.",
-  "entry": "uproot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uproot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uproot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uproot"
+ "name": "uproot",
+ "package": "uproot",
+ "version": "1.0.0",
+ "title": "مكتبة uproot للغة APL",
+ "description": "مكتبة uproot للغة APL. كلمات عربية للغة APL تلف حزمة uproot.",
+ "entry": "uproot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uproot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uproot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uproot"
 }
