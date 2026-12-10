@@ -3,7 +3,7 @@
  "package": "uproot",
  "version": "1.0.0",
  "title": "مكتبة uproot للغة APL",
- "description": "مكتبة uproot للغة APL. كلمات عربية للغة APL تلف حزمة uproot.",
+ "description": "قراءة ملفات ROOT الفيزيائية ببايثون خالص بأسماء عربية: الأشجار والمصفوفات.",
  "entry": "uproot_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
